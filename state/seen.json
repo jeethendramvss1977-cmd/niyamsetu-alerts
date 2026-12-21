@@ -12,6 +12,7 @@
    "8c81ce5f49f898fc",
    "3d4748feddabfc1f",
    "058247630c560a2e",
+   "4cebe67154135864",
    "965e83d8253db89d",
    "751dec73b5abb10c",
    "03ad77f68fc7e206",
@@ -24,8 +25,8 @@
    "37eab6c14a017db5",
    "8b2ed23683b1f7ed",
    "248ef8bf2989d8da",
-   "d54b4e6319c77c7a",
-   "1a925aadc8ca397b"
+   "1a925aadc8ca397b",
+   "d54b4e6319c77c7a"
   ],
   "rbi_notif": [
    "afdcb22c84c0863f",
@@ -41,6 +42,8 @@
    "ea66674e3428600f"
   ],
   "rbi_press": [
+   "3d0dd5ead486f08b",
+   "016d2cfbeb7e0d3b",
    "63a8ec3c9617c6a9",
    "cfa3a81c77282e61",
    "5253156b1d1615bb",
@@ -1752,18 +1755,18 @@
    "db20d23ab1256dc7",
    "00c120b80a2bc151",
    "ab2c0bfad34d91ae",
-   "d188c0b7efc77ead",
+   "b9152d5383251655",
    "d849f7da73126391",
    "461b8d04380a5d8d",
-   "599ff92b1fb211a9",
-   "e89e1ed968680410",
-   "131c8509cf73cef2",
-   "bad29c43fce9b7dd",
-   "fe396af84a579d30",
+   "7d5cb5f906e7bab7",
+   "738ba6a74b1235fb",
+   "2e545507f3ed5683",
+   "d009b377d1bba880",
+   "43032b496aa23d9b",
    "ef478473131a5f84",
    "1b90b3b57498f330",
+   "9d1bdc80f7d8febc",
    "9c9c31f17083a280",
-   "c0f5c40a3f1e5650",
    "98d1a99923c9d7d3",
    "d0d254af2e5a06b4",
    "3028bc5a49a56b9d",
@@ -1771,12 +1774,17 @@
    "98a3996f6b7520d0",
    "72523c11ab2701e1",
    "ec752630fc1e16c6",
+   "d188c0b7efc77ead",
+   "599ff92b1fb211a9",
+   "e89e1ed968680410",
+   "131c8509cf73cef2",
+   "bad29c43fce9b7dd",
+   "fe396af84a579d30",
+   "c0f5c40a3f1e5650",
    "f006ab6b5914aa18",
    "33c009f7aaaf9ff9",
-   "b9152d5383251655",
    "1164d9d642f2301b",
    "08b15203e2ad85f7",
-   "9d1bdc80f7d8febc",
    "19127c04cb4c89ed",
    "ef7d93ea63b85d35",
    "857ce107c343c427",
@@ -1830,32 +1838,32 @@
   "icai": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T18:46+05:30"
+   "last_ok": "2026-12-21T20:31+05:30"
   },
   "icsi": {
-   "fails": 16,
+   "fails": 17,
    "warned": true,
    "error": "no matching links found on the page"
   },
   "icmai": {
-   "fails": 16,
+   "fails": 17,
    "warned": true,
    "error": "no matching links found on the page"
   },
   "rbi_notif": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T18:46+05:30"
+   "last_ok": "2026-12-21T20:31+05:30"
   },
   "rbi_press": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T18:46+05:30"
+   "last_ok": "2026-12-21T20:31+05:30"
   },
   "sebi": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T18:46+05:30"
+   "last_ok": "2026-12-21T20:31+05:30"
   },
   "mca": {
    "fails": 16,
@@ -1868,44 +1876,44 @@
    "error": "403 Client Error: Forbidden for url: https://www.incometaxindia.gov.in/"
   },
   "cbic": {
-   "fails": 16,
+   "fails": 17,
    "warned": true,
    "error": "HTTPSConnectionPool(host='www.cbic.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: una"
   },
   "gst": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T18:46+05:30"
+   "last_ok": "2026-12-21T20:31+05:30"
   },
   "irdai": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T18:46+05:30"
+   "last_ok": "2026-12-21T20:31+05:30"
   },
   "ibbi": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T18:46+05:30"
+   "last_ok": "2026-12-21T20:31+05:30"
   },
   "nfra": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T18:46+05:30"
+   "last_ok": "2026-12-21T20:31+05:30"
   },
   "pfrda": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T18:46+05:30"
+   "last_ok": "2026-12-21T20:31+05:30"
   },
   "iica": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T18:46+05:30"
+   "last_ok": "2026-12-21T20:31+05:30"
   },
   "ifrs": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T18:46+05:30"
+   "last_ok": "2026-12-21T20:31+05:30"
   },
   "fasb": {
    "fails": 16,
@@ -1915,17 +1923,17 @@
   "irs": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T18:46+05:30"
+   "last_ok": "2026-12-21T20:31+05:30"
   },
   "iia": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T18:46+05:30"
+   "last_ok": "2026-12-21T20:31+05:30"
   },
   "sci": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T18:46+05:30"
+   "last_ok": "2026-12-21T20:31+05:30"
   },
   "itat": {
    "fails": 16,
@@ -1935,20 +1943,20 @@
   "nclt": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T18:46+05:30"
+   "last_ok": "2026-12-21T20:31+05:30"
   },
   "nclat": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T18:46+05:30"
+   "last_ok": "2026-12-21T20:31+05:30"
   },
   "cestat": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T18:46+05:30"
+   "last_ok": "2026-12-21T20:31+05:30"
   },
   "gstat": {
-   "fails": 16,
+   "fails": 17,
    "warned": true,
    "error": "HTTPSConnectionPool(host='www.gstat.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: un"
   },
@@ -1958,5 +1966,5 @@
    "error": "403 Client Error: Forbidden for url: https://www.incometaxindia.gov.in/advance-rulings"
   }
  },
- "last_run": "2026-12-21T18:46+05:30"
+ "last_run": "2026-12-21T20:31+05:30"
 }
