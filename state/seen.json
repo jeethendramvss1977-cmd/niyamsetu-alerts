@@ -40,6 +40,8 @@
    "ea66674e3428600f"
   ],
   "rbi_press": [
+   "5253156b1d1615bb",
+   "e6a6d1a5794098e3",
    "29d6b01412f55a32",
    "90bd882d202e434b",
    "107770ea857b0d5e",
@@ -54,7 +56,6 @@
    "e52cdb8d65bda6db"
   ],
   "sebi": [
-   "c2e756f24e1dd445",
    "024a10a78ff2efb4",
    "a19c5aefd4afe0ea",
    "9c37300f37620244",
@@ -84,7 +85,8 @@
    "666f50cd370cac49",
    "91f8fbf4fd66ec6d",
    "7492735386d914a6",
-   "3950db8d647e7357"
+   "3950db8d647e7357",
+   "c2e756f24e1dd445"
   ],
   "gst": [
    "33d23b74b8ba8936"
@@ -115,6 +117,7 @@
    "9128fd43054bb39d",
    "c2ee810bf23078dc",
    "7c121777c6ed1427",
+   "0d3c981438955806",
    "cc0b27216f8e668f",
    "c6480e479660bdb1",
    "1d76b2fed8dc8aff",
@@ -131,7 +134,6 @@
    "a86cfcea34d6c644",
    "7049232da14a554c",
    "59ea9e41c95b7c54",
-   "182d62a130877143",
    "a69ca09fe0fd6c94",
    "a36ad58ecaf0a1f3",
    "6cf0cb55fe258743",
@@ -144,7 +146,8 @@
    "9c494afa54d6dd3c",
    "845f14e1e94cd9c7",
    "4a0a7395dcfd8a2d",
-   "04c527d3975fea66"
+   "04c527d3975fea66",
+   "182d62a130877143"
   ],
   "ibbi": [
    "07ab13736917fc25",
@@ -1554,8 +1557,31 @@
    "a6b77a0436d796d9",
    "e69230b8bd3c62af",
    "e9f6f2002266d49f",
-   "ed5b7725bbdf099e",
-   "2fe1c206846864a8",
+   "72e6c8fe03f57b28",
+   "0ab708c31ee2723d",
+   "e1924efe4626f177",
+   "1f734396329c595e",
+   "b152b80167ac74c8",
+   "5a3014a8a75d2749",
+   "e9d097fc4da80099",
+   "ad708b5b11f760f2",
+   "47a50825096cf377",
+   "cf20c5e85c8e9596",
+   "e653ddc1d478c25f",
+   "2093a071c9c92b30",
+   "fb0bf90bcd1aaec5",
+   "e1c4e378e842cf33",
+   "87e073550cef35fb",
+   "5c6f3b0c3282a982",
+   "e1471798545e31c3",
+   "73ce358a4943d481",
+   "32f54fd8af945662",
+   "b426b183004952c2",
+   "46bfe9214701f926",
+   "acf4fb37125e7af6",
+   "c6d8f227345e5857",
+   "e2af152ed275e5b6",
+   "55026bf629a4cdec",
    "a497eecba47750ca",
    "4c86afbacd114ac5",
    "9693ef3dcc88b876",
@@ -1585,6 +1611,8 @@
    "6d7a339d6131f5cc",
    "dcf7cfd3499f18b1",
    "32d8e237ad903c26",
+   "ed5b7725bbdf099e",
+   "2fe1c206846864a8",
    "2d5331231bcf4a83"
   ],
   "nclt": [
@@ -1655,39 +1683,44 @@
    "db20d23ab1256dc7",
    "00c120b80a2bc151",
    "ab2c0bfad34d91ae",
-   "77c0a4fc2aaf0a5d",
-   "33c009f7aaaf9ff9",
+   "4763c2ec0410ccfb",
+   "b9152d5383251655",
    "1164d9d642f2301b",
-   "ce964a1ed3d76f16",
-   "1b90b3b57498f330",
+   "35f95990235bf9b5",
    "ef478473131a5f84",
+   "1b90b3b57498f330",
    "0b0b5ad414777378",
    "b552f4adae19945f",
-   "1dda370f6f2e85ea",
-   "fdd2c78272f23414",
-   "6636abc3334270b9",
-   "076863753fa0827f",
-   "c91ff7330bfc4761",
+   "f6826203e8734689",
+   "9b517c9f6d8eb683",
+   "e9d55bc33bf03b0a",
+   "19faead5f2b30fe4",
+   "ef7d93ea63b85d35",
    "d0d254af2e5a06b4",
    "3028bc5a49a56b9d",
    "6db302e0f25a0e63",
    "98a3996f6b7520d0",
    "72523c11ab2701e1",
    "ec752630fc1e16c6",
+   "77c0a4fc2aaf0a5d",
+   "33c009f7aaaf9ff9",
+   "ce964a1ed3d76f16",
+   "1dda370f6f2e85ea",
+   "fdd2c78272f23414",
+   "6636abc3334270b9",
+   "076863753fa0827f",
+   "c91ff7330bfc4761",
    "cdf8852fb2a3007a",
    "15743730b1de3320",
    "461b8d04380a5d8d",
-   "4763c2ec0410ccfb",
    "5d2908cc4c9332bf",
    "9d1bdc80f7d8febc",
    "3153a378fef9accd",
    "6408f585233b0928",
    "b4fa56c817fab6c8",
-   "b9152d5383251655",
    "6ae677919be993e7",
    "5cae49829449d5d3",
    "8d6d6b5500d3194b",
-   "35f95990235bf9b5",
    "6dd01cddd9205f1d",
    "f386d75329be3d50",
    "f6162d364c877a83",
@@ -1711,134 +1744,134 @@
   "icai": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T10:39+05:30"
+   "last_ok": "2026-12-21T13:08+05:30"
   },
   "icsi": {
-   "fails": 12,
+   "fails": 13,
    "warned": true,
    "error": "no matching links found on the page"
   },
   "icmai": {
-   "fails": 12,
+   "fails": 13,
    "warned": true,
    "error": "no matching links found on the page"
   },
   "rbi_notif": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T10:39+05:30"
+   "last_ok": "2026-12-21T13:08+05:30"
   },
   "rbi_press": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T10:39+05:30"
+   "last_ok": "2026-12-21T13:08+05:30"
   },
   "sebi": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T10:39+05:30"
+   "last_ok": "2026-12-21T13:08+05:30"
   },
   "mca": {
-   "fails": 12,
+   "fails": 13,
    "warned": true,
    "error": "403 Client Error: Forbidden for url: https://www.mca.gov.in/"
   },
   "cbdt": {
-   "fails": 12,
+   "fails": 13,
    "warned": true,
    "error": "403 Client Error: Forbidden for url: https://www.incometaxindia.gov.in/"
   },
   "cbic": {
-   "fails": 12,
+   "fails": 13,
    "warned": true,
    "error": "HTTPSConnectionPool(host='www.cbic.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: una"
   },
   "gst": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T10:39+05:30"
+   "last_ok": "2026-12-21T13:08+05:30"
   },
   "irdai": {
-   "fails": 1,
+   "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T08:30+05:30",
-   "error": "504 Server Error: Gateway Time-out for url: https://irdai.gov.in/"
+   "last_ok": "2026-12-21T13:08+05:30"
   },
   "ibbi": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T10:39+05:30"
+   "last_ok": "2026-12-21T13:08+05:30"
   },
   "nfra": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T10:39+05:30"
+   "last_ok": "2026-12-21T13:08+05:30"
   },
   "pfrda": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T10:39+05:30"
+   "last_ok": "2026-12-21T13:08+05:30"
   },
   "iica": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T10:39+05:30"
+   "last_ok": "2026-12-21T13:08+05:30"
   },
   "ifrs": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T10:39+05:30"
+   "last_ok": "2026-12-21T13:08+05:30"
   },
   "fasb": {
-   "fails": 12,
+   "fails": 13,
    "warned": true,
    "error": "403 Client Error: Forbidden for url: https://www.fasb.org/"
   },
   "irs": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T10:39+05:30"
+   "last_ok": "2026-12-21T13:08+05:30"
   },
   "iia": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T10:39+05:30"
+   "last_ok": "2026-12-21T13:08+05:30"
   },
   "sci": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T10:39+05:30"
+   "last_ok": "2026-12-21T13:08+05:30"
   },
   "itat": {
-   "fails": 12,
+   "fails": 13,
    "warned": true,
-   "error": "HTTPSConnectionPool(host='itat.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='itat.gov.in', port=443) at 0x7f7754d6b2c0>, 'Connection to ita"
+   "error": "HTTPSConnectionPool(host='itat.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='itat.gov.in', port=443) at 0x7fd49d1d71a0>, 'Connection to ita"
   },
   "nclt": {
-   "fails": 0,
+   "fails": 1,
    "warned": false,
-   "last_ok": "2026-12-21T10:39+05:30"
+   "last_ok": "2026-12-21T10:39+05:30",
+   "error": "403 Client Error: Forbidden for url: https://nclt.gov.in/core/install.php"
   },
   "nclat": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T10:39+05:30"
+   "last_ok": "2026-12-21T13:08+05:30"
   },
   "cestat": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-21T10:39+05:30"
+   "last_ok": "2026-12-21T13:08+05:30"
   },
   "gstat": {
-   "fails": 12,
+   "fails": 13,
    "warned": true,
    "error": "HTTPSConnectionPool(host='www.gstat.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: un"
   },
   "bar": {
-   "fails": 12,
+   "fails": 13,
    "warned": true,
    "error": "403 Client Error: Forbidden for url: https://www.incometaxindia.gov.in/advance-rulings"
   }
  },
- "last_run": "2026-12-21T10:39+05:30"
+ "last_run": "2026-12-21T13:08+05:30"
 }
