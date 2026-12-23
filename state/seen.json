@@ -2042,32 +2042,32 @@
   "icai": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-24T02:23+05:30"
+   "last_ok": "2026-12-24T04:20+05:30"
   },
   "icsi": {
-   "fails": 44,
+   "fails": 45,
    "warned": true,
    "error": "no matching links found on the page"
   },
   "icmai": {
-   "fails": 44,
+   "fails": 45,
    "warned": true,
    "error": "no matching links found on the page"
   },
   "rbi_notif": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-24T02:23+05:30"
+   "last_ok": "2026-12-24T04:20+05:30"
   },
   "rbi_press": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-24T02:23+05:30"
+   "last_ok": "2026-12-24T04:20+05:30"
   },
   "sebi": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-24T02:23+05:30"
+   "last_ok": "2026-12-24T04:20+05:30"
   },
   "mca": {
    "fails": 16,
@@ -2080,44 +2080,44 @@
    "error": "403 Client Error: Forbidden for url: https://www.incometaxindia.gov.in/"
   },
   "cbic": {
-   "fails": 44,
+   "fails": 45,
    "warned": true,
    "error": "HTTPSConnectionPool(host='www.cbic.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: una"
   },
   "gst": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-24T02:23+05:30"
+   "last_ok": "2026-12-24T04:20+05:30"
   },
   "irdai": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-24T02:23+05:30"
+   "last_ok": "2026-12-24T04:20+05:30"
   },
   "ibbi": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-24T02:23+05:30"
+   "last_ok": "2026-12-24T04:20+05:30"
   },
   "nfra": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-24T02:23+05:30"
+   "last_ok": "2026-12-24T04:20+05:30"
   },
   "pfrda": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-24T02:23+05:30"
+   "last_ok": "2026-12-24T04:20+05:30"
   },
   "iica": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-24T02:23+05:30"
+   "last_ok": "2026-12-24T04:20+05:30"
   },
   "ifrs": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-24T02:23+05:30"
+   "last_ok": "2026-12-24T04:20+05:30"
   },
   "fasb": {
    "fails": 16,
@@ -2127,17 +2127,17 @@
   "irs": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-24T02:23+05:30"
+   "last_ok": "2026-12-24T04:20+05:30"
   },
   "iia": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-24T02:23+05:30"
+   "last_ok": "2026-12-24T04:20+05:30"
   },
   "sci": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-24T02:23+05:30"
+   "last_ok": "2026-12-24T04:20+05:30"
   },
   "itat": {
    "fails": 16,
@@ -2147,20 +2147,20 @@
   "nclt": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-24T02:23+05:30"
+   "last_ok": "2026-12-24T04:20+05:30"
   },
   "nclat": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-24T02:23+05:30"
+   "last_ok": "2026-12-24T04:20+05:30"
   },
   "cestat": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-24T02:23+05:30"
+   "last_ok": "2026-12-24T04:20+05:30"
   },
   "gstat": {
-   "fails": 44,
+   "fails": 45,
    "warned": true,
    "error": "HTTPSConnectionPool(host='www.gstat.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: un"
   },
@@ -2170,5 +2170,5 @@
    "error": "403 Client Error: Forbidden for url: https://www.incometaxindia.gov.in/advance-rulings"
   }
  },
- "last_run": "2026-12-24T02:23+05:30"
+ "last_run": "2026-12-24T04:20+05:30"
 }
