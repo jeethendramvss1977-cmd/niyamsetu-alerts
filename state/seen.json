@@ -1608,6 +1608,31 @@
    "86022c1a7d4b2ee1",
    "ed616cc1c930482d",
    "3024e4b36bfff79e",
+   "8d2ff7995afa8f4f",
+   "395baf353fd73935",
+   "a8d7f66bb850571f",
+   "9b9933e8177b24d6",
+   "14ff2baa6dd2b007",
+   "90c8ed878e9c6430",
+   "825d796bde481ee8",
+   "ea35c12d26846599",
+   "d0b7d6a15c7209b3",
+   "23a17f0cfc0c6c30",
+   "b80eb30f86c0fbcd",
+   "3753c8db3fe83510",
+   "294752ac9d633e61",
+   "ba49be0686327986",
+   "e11d3a89fd403169",
+   "abf63f6e755e4a18",
+   "621901acebfad1ec",
+   "06cddb7583c2defe",
+   "297c754265db2e04",
+   "11d66fdef27ed458",
+   "75198c2249b6558e",
+   "bee05c8cd6dcadd8",
+   "42fe1034cb909761",
+   "a6b77a0436d796d9",
+   "e69230b8bd3c62af",
    "a2eaad6e7ebb2394",
    "49797c9d54898bc7",
    "6d39b830359a6dd9",
@@ -1665,31 +1690,6 @@
    "dcf7cfd3499f18b1",
    "a37f640db0b0be8a",
    "32d8e237ad903c26",
-   "8d2ff7995afa8f4f",
-   "395baf353fd73935",
-   "a8d7f66bb850571f",
-   "9b9933e8177b24d6",
-   "14ff2baa6dd2b007",
-   "90c8ed878e9c6430",
-   "825d796bde481ee8",
-   "ea35c12d26846599",
-   "d0b7d6a15c7209b3",
-   "23a17f0cfc0c6c30",
-   "b80eb30f86c0fbcd",
-   "3753c8db3fe83510",
-   "294752ac9d633e61",
-   "ba49be0686327986",
-   "e11d3a89fd403169",
-   "abf63f6e755e4a18",
-   "621901acebfad1ec",
-   "06cddb7583c2defe",
-   "297c754265db2e04",
-   "11d66fdef27ed458",
-   "75198c2249b6558e",
-   "bee05c8cd6dcadd8",
-   "42fe1034cb909761",
-   "a6b77a0436d796d9",
-   "e69230b8bd3c62af",
    "5483ba01a8998b3e",
    "de8265dff1a8d7d8",
    "0b9db849de274f3d",
@@ -2133,6 +2133,8 @@
    "a9318a861994da08"
   ],
   "taxmann": [
+   "ec66dfaab26e5cff",
+   "196e2c130e6c96e8",
    "f679d4582bf8a25e",
    "8f7b1203fc8ddef5",
    "9ace1b109a13239b",
@@ -2169,32 +2171,32 @@
   "icai": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "icsi": {
-   "fails": 72,
+   "fails": 73,
    "warned": true,
    "error": "no matching links found on the page"
   },
   "icmai": {
-   "fails": 72,
+   "fails": 73,
    "warned": true,
    "error": "no matching links found on the page"
   },
   "rbi_notif": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "rbi_press": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "sebi": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "mca": {
    "fails": 16,
@@ -2207,44 +2209,44 @@
    "error": "403 Client Error: Forbidden for url: https://www.incometaxindia.gov.in/"
   },
   "cbic": {
-   "fails": 72,
+   "fails": 73,
    "warned": true,
    "error": "no matching links found on the page"
   },
   "gst": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "irdai": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "ibbi": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "nfra": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "pfrda": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "iica": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "ifrs": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "fasb": {
    "fails": 16,
@@ -2254,17 +2256,17 @@
   "irs": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "iia": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "sci": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "itat": {
    "fails": 16,
@@ -2274,22 +2276,22 @@
   "nclt": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "nclat": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "cestat": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "gstat": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "bar": {
    "fails": 16,
@@ -2299,7 +2301,7 @@
   "taxmann": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "taxtmi": {
    "fails": 1,
@@ -2309,7 +2311,7 @@
   "pib_tax": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2026-12-26T08:26+05:30"
+   "last_ok": "2026-12-26T10:26+05:30"
   },
   "cbdt_circ": {
    "fails": 1,
@@ -2327,5 +2329,5 @@
    "error": "403 Client Error: Forbidden for url: https://www.incometaxindia.gov.in//press-release-rss-feed/-/asset_publisher/bxhj/rss"
   }
  },
- "last_run": "2026-12-26T08:26+05:30"
+ "last_run": "2026-12-26T10:26+05:30"
 }
