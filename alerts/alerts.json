@@ -4309,5 +4309,41 @@
   "source": "ICAI announcements",
   "title": "Exposure Drafts",
   "link": "https://www.icai.org/resources.html?category=exposure"
+ },
+ {
+  "id": "3d012e4af017968f",
+  "time": "2026-12-31T09:03+05:30",
+  "tab": "regulators",
+  "tab_label": "Regulators",
+  "source": "RBI press releases",
+  "title": "Money Market Operations as on December 30, 2026",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64289"
+ },
+ {
+  "id": "6174920bc0bac9c4",
+  "time": "2026-12-31T09:03+05:30",
+  "tab": "regulators",
+  "tab_label": "Regulators",
+  "source": "CBDT / CBIC / GST / MCA (CorpLawUpdates)",
+  "title": "CBIC Notification 44/2026-Customs (ADD): PTBP from China USD 115/MT, Taiwan USD 28/MT for 5 Years",
+  "link": "https://www.corplawupdates.in/updates/cbic-notification-44-2026-customs-add-ptbp-china-taiwan"
+ },
+ {
+  "id": "8edb69c8742c0ed9",
+  "time": "2026-12-31T09:03+05:30",
+  "tab": "regulators",
+  "tab_label": "Regulators",
+  "source": "CBDT / CBIC / GST / MCA (CorpLawUpdates)",
+  "title": "CBIC Notification 45/2026-Customs (ADD): PCB Tools from China at 17% of CIF",
+  "link": "https://www.corplawupdates.in/updates/cbic-notification-45-2026-customs-add-pcb-tools-china"
+ },
+ {
+  "id": "8a382183c05ca73e",
+  "time": "2026-12-31T09:03+05:30",
+  "tab": "regulators",
+  "tab_label": "Regulators",
+  "source": "CBDT / CBIC / GST / MCA (CorpLawUpdates)",
+  "title": "GST Amendment Bills 2026 Passed by Lok Sabha: Arrest Power to Go, ₹5 Crore Prosecution Bar",
+  "link": "https://www.corplawupdates.in/updates/gst-amendment-bills-2026-passed-lok-sabha"
  }
 ]
