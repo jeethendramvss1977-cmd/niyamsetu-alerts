@@ -1,9 +1,8 @@
 {
  "seen": {
   "icai": [
-   "ddb794f00ab03d26",
-   "6246055e61e3b2da",
    "1a925aadc8ca397b",
+   "e2cbdcbcbe046465",
    "1a004b8fe6fbd06b",
    "923e07a3496fd851",
    "235b7d5cbe2f3ac9",
@@ -14,9 +13,11 @@
    "ad164caaa0fb19d9",
    "3f26c533b6b7d8c3",
    "672980221d0664fa",
+   "dd71034d75a3628c",
+   "ddb794f00ab03d26",
+   "6246055e61e3b2da",
    "511ccfbf84738803",
    "4b91a5069e8ce82f",
-   "dd71034d75a3628c",
    "84f71fbf9159608f",
    "084f40291c507431",
    "8fbb6738d50506cb",
@@ -163,6 +164,10 @@
    "e52cdb8d65bda6db"
   ],
   "sebi": [
+   "e3ec2e1d7412252c",
+   "f0c0203926193983",
+   "58ec4ecab3a7b9f9",
+   "e4c2c020b80a0bdf",
    "56fd7e253a9f856b",
    "56989ccc4acbcd1e",
    "d633efb53b08190c",
@@ -185,6 +190,8 @@
    "dde468f0ad3285c3",
    "9004d5d425dd0a1e",
    "3c6d99d1b8fc02ae",
+   "9812a502416df0b0",
+   "9ccaf9235fa06e46",
    "153d1df85a31109a",
    "153695275348a73b",
    "512d3bfea71e69a6",
@@ -289,6 +296,7 @@
    "b62d6480f0ea70af",
    "9128fd43054bb39d",
    "c2ee810bf23078dc",
+   "eb1a139f91485858",
    "8e0d4e577acfc0c5",
    "453f0db45f25b580",
    "9b3f00cbe756505f",
@@ -307,7 +315,6 @@
    "1d76b2fed8dc8aff",
    "83854180f3d0c197",
    "16cd366e3959a2dc",
-   "b696035b6000e5d8",
    "a69ca09fe0fd6c94",
    "a36ad58ecaf0a1f3",
    "6cf0cb55fe258743",
@@ -321,6 +328,7 @@
    "845f14e1e94cd9c7",
    "4a0a7395dcfd8a2d",
    "04c527d3975fea66",
+   "b696035b6000e5d8",
    "08ed2bd5b1480889",
    "3388286bb6fb01db",
    "61ba4a85d41647b0",
@@ -1629,15 +1637,18 @@
    "d519cdcdf0d783a2",
    "4664494f270e90c1",
    "6889a23a3be4ec97",
+   "8f31f46ceec09c29",
+   "149af8476f12b89e",
+   "15bcc7d137902424",
+   "884c233e3b2aaab8",
+   "531ffdaa36c984f4",
+   "553fd23c11c266cd",
+   "6c5b47563ccecdb8",
    "a6ae3d815dc9c5b2",
    "48deb14bb4f97dce",
    "91a819917cf2d279",
    "1598f16bc4f442ee",
    "1f52871cc75a7da0",
-   "884c233e3b2aaab8",
-   "531ffdaa36c984f4",
-   "553fd23c11c266cd",
-   "6c5b47563ccecdb8",
    "1592ebc712f984e8",
    "280bb1cfa3a1afa6"
   ],
@@ -1720,12 +1731,12 @@
    "4c051da49895c799",
    "c08df5c9fe8905bb",
    "5b77e622fe96ec7d",
+   "79f9071b11899c65",
    "f67bc883164454e7",
    "f13816cd74a0e23d",
    "92d0b329864845d2",
    "59880295c8846114",
    "f02220afb3a20b19",
-   "df0bd7c561114e6f",
    "8d2ff7995afa8f4f",
    "395baf353fd73935",
    "a8d7f66bb850571f",
@@ -1780,11 +1791,12 @@
    "3d28959cf94a4d25",
    "fb829211803f395f",
    "870b7f69d5da4cc3",
-   "d8432f7d9ad97cd4",
    "6d7a339d6131f5cc",
    "dcf7cfd3499f18b1",
    "a37f640db0b0be8a",
    "32d8e237ad903c26",
+   "df0bd7c561114e6f",
+   "d8432f7d9ad97cd4",
    "ed616cc1c930482d",
    "a2eaad6e7ebb2394",
    "49797c9d54898bc7",
@@ -2011,8 +2023,8 @@
    "4cde098e3da99ec2",
    "399b1eafcb182cee",
    "1549b3a68d750f84",
-   "1fb3ad5bbeeec34d",
    "30bb51a6cdc9353c",
+   "1fb3ad5bbeeec34d",
    "365c607214243e5f",
    "e1277177810ae9bc",
    "bbf46ba624f65140",
@@ -2021,10 +2033,10 @@
    "13f035a348374583",
    "c3326d8000a64e4c",
    "9f75ec705415bafd",
-   "e6608e51dcdc0fe8",
+   "e9f7cb4689463bf9",
    "85f87b9eb47de750",
    "97c2d2d89a86a861",
-   "e9f7cb4689463bf9",
+   "e6608e51dcdc0fe8",
    "835459f2ed715b4f",
    "8e7cb669678eedb5",
    "0198adf738de5d0e",
@@ -2054,20 +2066,20 @@
    "a82429630838f029",
    "be4b6e812f5d938d",
    "2b5b421de6252047",
-   "2d1e0b4992fc5e4d",
-   "0577deb472218857",
-   "4c9af7898c18ba57",
+   "53ad3a598e5ef09b",
+   "5dd1617225229e73",
+   "49a581233743b19d",
+   "43d7e2a99d648174",
    "d1c11e015e0f14aa",
-   "ac569951c38542e7",
    "8aab88e8ceb36680",
    "145dfb2bced484d1",
    "60780b640e05497f",
    "a0d23533e01d2d0e",
    "d2a7a1538ad3fa27",
    "10295edda46bfbe7",
-   "b40536dac638060a",
+   "0466d8443764fc34",
    "64da4166321ca587",
-   "fd3093dec5b1fd4d",
+   "a0e9a298992df09c",
    "dae4db479066dd3a",
    "4d422a12c7052a0b",
    "2a612fb9bbc274f3",
@@ -2084,18 +2096,18 @@
    "81329fd0835d2cb0",
    "d0d254af2e5a06b4",
    "ec752630fc1e16c6",
+   "2d1e0b4992fc5e4d",
+   "0577deb472218857",
+   "4c9af7898c18ba57",
+   "ac569951c38542e7",
+   "b40536dac638060a",
+   "fd3093dec5b1fd4d",
    "a8c001a8ce6b5ab6",
-   "5dd1617225229e73",
-   "49a581233743b19d",
    "d56bfd5a3ae72c8f",
    "07965162b5814cae",
    "56a48df9d2655e71",
-   "43d7e2a99d648174",
-   "53ad3a598e5ef09b",
    "69c4e2b4b0d03a5f",
-   "a0e9a298992df09c",
    "9f5cd3367b5023cd",
-   "0466d8443764fc34",
    "f92304ec4b96e893",
    "69b1a6a99bd3e033",
    "590d939878c7c018",
@@ -2403,34 +2415,34 @@
   "icai": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "icsi": {
-   "fails": 120,
+   "fails": 121,
    "warned": true,
    "error": "no matching links found on the page"
   },
   "icmai": {
-   "fails": 120,
+   "fails": 121,
    "warned": true,
    "error": "no matching links found on the page"
   },
   "rbi_notif": {
-   "fails": 2,
+   "fails": 3,
    "warned": false,
    "last_ok": "2026-12-31T17:51+05:30",
-   "error": "404 Client Error: Not Found for url: https://rbi.org.in/notifications_rss.xml"
+   "error": "feed had no entries"
   },
   "rbi_press": {
-   "fails": 2,
+   "fails": 3,
    "warned": false,
    "last_ok": "2026-12-31T17:51+05:30",
-   "error": "404 Client Error: Not Found for url: https://rbi.org.in/pressreleases_rss.xml"
+   "error": "feed had no entries"
   },
   "sebi": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "mca": {
    "fails": 16,
@@ -2443,44 +2455,44 @@
    "error": "403 Client Error: Forbidden for url: https://www.incometaxindia.gov.in/"
   },
   "cbic": {
-   "fails": 120,
+   "fails": 121,
    "warned": true,
    "error": "no matching links found on the page"
   },
   "gst": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "irdai": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "ibbi": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "nfra": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "pfrda": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "iica": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "ifrs": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "fasb": {
    "fails": 16,
@@ -2490,17 +2502,17 @@
   "irs": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "iia": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "sci": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "itat": {
    "fails": 16,
@@ -2510,22 +2522,22 @@
   "nclt": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "nclat": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "cestat": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "gstat": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "bar": {
    "fails": 16,
@@ -2535,7 +2547,7 @@
   "taxmann": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "taxtmi": {
    "fails": 2,
@@ -2545,7 +2557,7 @@
   "pib_tax": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "cbdt_circ": {
    "fails": 2,
@@ -2565,7 +2577,7 @@
   "corplaw_tax": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "taxguru_notif": {
    "fails": 1,
@@ -2575,16 +2587,16 @@
   "caclub_notices": {
    "fails": 0,
    "warned": false,
-   "last_ok": "2027-01-01T08:14+05:30"
+   "last_ok": "2027-01-01T18:20+05:30"
   },
   "taxscan": {
-   "fails": 1,
+   "fails": 2,
    "warned": false,
    "last_ok": "2027-01-01T02:26+05:30",
    "error": "403 Client Error: Forbidden for url: https://www.taxscan.in/feed"
   }
  },
- "last_run": "2027-01-01T08:14+05:30",
+ "last_run": "2027-01-01T18:20+05:30",
  "dedup": {
   "title|802ca5310ed5de67": {
    "t": "2026-12-31T09:03+05:30",
@@ -9040,6 +9052,46 @@
   },
   "title|86a95e1a659b5a91": {
    "t": "2027-01-01T08:14+05:30",
+   "s": "NCLAT"
+  },
+  "title|544a85de5fe06926": {
+   "t": "2027-01-01T18:20+05:30",
+   "s": "ICAI announcements"
+  },
+  "title|7e03a07c24a967fa": {
+   "t": "2027-01-01T18:20+05:30",
+   "s": "SEBI"
+  },
+  "title|c97ff70da237c370": {
+   "t": "2027-01-01T18:20+05:30",
+   "s": "SEBI"
+  },
+  "title|56b0bee3f5c222a1": {
+   "t": "2027-01-01T18:20+05:30",
+   "s": "SEBI"
+  },
+  "title|416ba68776249949": {
+   "t": "2027-01-01T18:20+05:30",
+   "s": "SEBI"
+  },
+  "title|ce6672b736784f5c": {
+   "t": "2027-01-01T18:20+05:30",
+   "s": "SEBI"
+  },
+  "title|b429dfafb9962c09": {
+   "t": "2027-01-01T18:20+05:30",
+   "s": "SEBI"
+  },
+  "title|367e78a7a469d036": {
+   "t": "2027-01-01T18:20+05:30",
+   "s": "Supreme Court"
+  },
+  "title|cb0f875ed6a8f977": {
+   "t": "2027-01-01T18:20+05:30",
+   "s": "NCLT"
+  },
+  "title|6069d5da02891133": {
+   "t": "2027-01-01T18:20+05:30",
    "s": "NCLAT"
   }
  }
